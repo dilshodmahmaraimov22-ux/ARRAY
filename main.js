@@ -39,3 +39,10 @@
 
 // let arr = [4, 9, 16, 25];
 // console.log(Math.sqrt(4), Math.sqrt(9), Math,sqrt(16), Math,sqrt(25));
+
+// 8-masala
+
+// let arr = ["apple", "banana", "kiwi", "pear"];
+// let newArr = arr.filter(item => item.length > 4)
+// console.log(newArr);
+
