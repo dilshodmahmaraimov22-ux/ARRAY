@@ -1,0 +1,34 @@
+// 1-masala
+
+// let arr = [1, 2, 3, 4, 5];
+// let newArr = arr.map(item => item * 2);
+// console.log(newArr);
+
+// 2-masala
+
+// let arr = [10, 15, 20, 25, 30];
+// let newArr = arr.filter(item => item > 20)
+// console.log(newArr);
+
+// 3-masala
+
+// let arr = ["Ali", "Vali", "Hasan", "Husan"]; 
+// let newArr = arr.find(item => item === "Hasan");
+// console.log(newArr);
+
+// 4-masala
+
+// let arr = [5, 8, 12, 20];
+// let newArr = arr.reduce((acc , curr) => acc + curr, 0);
+// console.log(newArr);
+
+// 5-masala
+
+// let a = +prompt("a sonini kiriting")
+// let b = +prompt("b sonini kiriting")
+// let c = +prompt("c sonini kiriting")
+// let d = +prompt("d sonini kiriting")
+// let e = +prompt("e sonini kiriting")
+// console.log(Math.max(a, b, c, d, e));
+
+// 6-masala
