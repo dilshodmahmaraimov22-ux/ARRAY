@@ -46,3 +46,8 @@
 // let newArr = arr.filter(item => item.length > 4)
 // console.log(newArr);
 
+// 9-masala
+
+let arr = [3, 7, 2, 9, 1];
+let newArr = arr.sort((a, b) => a - b);
+console.log(newArr);
