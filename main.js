@@ -32,3 +32,10 @@
 // console.log(Math.max(a, b, c, d, e));
 
 // 6-masala
+
+// let arr = [1, 2, 3, 2, 4, 1, 5];
+
+// 7-masala
+
+// let arr = [4, 9, 16, 25];
+// console.log(Math.sqrt(4), Math.sqrt(9), Math,sqrt(16), Math,sqrt(25));
