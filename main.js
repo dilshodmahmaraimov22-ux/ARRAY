@@ -61,16 +61,27 @@
 
 // 12-masala
 
-let arr = [12, 45, 6, 78, 34];
+// let arr = [12, 45, 6, 78, 34];
 
 // let newArr = Math.min(... arr)
 // console.log(newArr);
 
-let min = arr[0];
-for(i = 1, i < arr.length, i++){
-    if (arr[i] < min){
-        min = arr[i];
-    }
-}
-console.log(min);
+// let min = arr[0];
+// for(i = 1, i < arr.length, i++){
+//     if (arr[i] < min){
+//         min = arr[i];
+//     }
+// }
+// console.log(min);
 
+// 13-masala
+
+// let arr = ["salom", "dunyo"]
+// for (let i = 0; i < arr.length; i++){
+//     console.log(arr[i].toUpperCase());
+    
+// }
+
+// 14-masala
+
+let arr = [1, 2, 3, 4, 5, 6]
