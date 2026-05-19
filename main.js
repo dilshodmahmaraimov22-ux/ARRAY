@@ -33,7 +33,15 @@
 
 // 6-masala
 
-// let arr = [1, 2, 3, 2, 4, 1, 5];
+let arr = [1, 2, 3, 2, 4, 1, 5];
+let result = [];
+for(let i = 0; i < arr.length; i++){
+    if(!result.includes(arr[i])){
+        result.push(arr[i]);
+    }
+}
+console.log(result);
+
 
 // 7-masala
 
@@ -84,10 +92,10 @@
 
 // 14-masala
 
-let arr = [1, 2, 3, 4, 5, 6]
-for (let i = 0; i < arr.length; i++){
-    if(arr[i] % 2 == 0){
-        console.log(arr[i] * 2);
+// let arr = [1, 2, 3, 4, 5, 6]
+// for (let i = 0; i < arr.length; i++){
+//     if(arr[i] % 2 == 0){
+//         console.log(arr[i] * 2);
         
-    }
-}
+//     }
+// }
