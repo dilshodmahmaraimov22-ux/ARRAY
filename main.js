@@ -48,6 +48,29 @@
 
 // 9-masala
 
-let arr = [3, 7, 2, 9, 1];
-let newArr = arr.sort((a, b) => a - b);
-console.log(newArr);
+// let arr = [3, 7, 2, 9, 1];
+// let newArr = arr.sort((a, b) => a - b);
+// console.log(newArr);
+
+// 11-masala
+
+// let a = [1, 2, 3];
+// let b = [3, 4, 5];
+// let result = [... new Set([... a, ... b])]
+// console.log(result);
+
+// 12-masala
+
+let arr = [12, 45, 6, 78, 34];
+
+// let newArr = Math.min(... arr)
+// console.log(newArr);
+
+let min = arr[0];
+for(i = 1, i < arr.length, i++){
+    if (arr[i] < min){
+        min = arr[i];
+    }
+}
+console.log(min);
+
